@@ -1,0 +1,7 @@
+*
+!Dockerfile
+!container/
+!container/**
+!monitor.sh
+!vendor/
+!vendor/**

@@ -1,0 +1,15 @@
+name: codyssey-b4-1
+services:
+  agent:
+    build: .
+    platform: linux/amd64
+    cap_add:
+      - NET_ADMIN
+    ports:
+      - "127.0.0.1:20022:20022/tcp"
+      - "127.0.0.1:15034:15034/tcp"
+    volumes:
+      - agent-logs:/var/log/agent-app
+      - ./.state/id_ed25519.pub:/run/codyssey-admin.pub:ro
+volumes:
+  agent-logs:
